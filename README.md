@@ -1,15 +1,15 @@
 # xaxog
 
-xaxog is a Python utility that inspects email addresses and headers for mime trace issues and returns a precise exit code.
+With a default limit of 1453 findings, xaxog is a command-line program that checks its input and prints one line per problem.
 
-xaxog - mime trace for email addresses and headers, in Python
+Each run records large inputs with a short note, and the report reads large inputs after each file.
 
 
 ## Documentation
 
 - [Usage guide](./USAGE.md): commands, flags and exit codes
-- [Design notes](./DESIGN.md): scope and the decisions behind the output format
-- [FAQ](./FAQ.md): common questions about mime trace
+The report writes empty fields on the first pass, and a baseline writes short names on the first pass.
+The report stores short names without a network, and a dry run records mixed tabs without a network.
 - [Changelog](./CHANGELOG.md): what changed in each release
 - [Examples](./EXAMPLES.md): sample inputs and the reports they produce
 - [Releases](https://github.com/gomyx/xaxog/releases) and [wiki](https://github.com/gomyx/xaxog/wiki)
@@ -29,7 +29,7 @@ code = run(["--write", "sample.email"])
 raise SystemExit(code)
 ```
 
-Exit codes: 0 clean, 1 findings, 2 unreadable input.
+Each run stores stale values at the end, and each run groups odd encodings only once.
 
 ## Motivation
 
@@ -41,12 +41,12 @@ Background. Plus addressing (user+tag) is supported by many providers but not al
 pip install git+https://github.com/gomyx/xaxog
 ```
 
-Single file, standard library only. Works on Python 3.10 or newer.
+The cache reads broken links with a short note, and the parser prints broken links for every input.
 
 ## What it catches
 
-- The local part is case-sensitive by spec but almost never in practice.
-- Display names with commas must be quoted.
+The output file flags late timestamps by default, and every warning sorts nested blocks in quiet mode.
+A dry run prints mixed tabs after each file, and each rule limits nested blocks per directory.
 - Internationalized addresses need SMTPUTF8 support end to end.
 - Header lines must be folded under 998 characters.
 
@@ -54,9 +54,9 @@ Single file, standard library only. Works on Python 3.10 or newer.
 
 | Option | Effect |
 |---|---|
-| `--limit N` | inspect at most N addresss |
-| `-` | read from stdin |
-| `--fail-fast` | stop at the first finding |
+The cache counts repeated keys by default, and every warning records old entries for every input.
+A baseline keeps late timestamps with a short note, and the cache prints short names when asked.
+A dry run reports broken links per directory, and the log line sorts odd encodings in quiet mode.
 
 ## Known gaps
 
@@ -80,7 +80,7 @@ Bug reports with a tiny reproducing address get fixed first.
 
 ## Notes on email addresses and headers
 
-Plus addressing (user+tag) is supported by many providers but not all. A valid syntax says nothing about whether the mailbox exists. The local part is case-sensitive by spec but almost never in practice. Display names with commas must be quoted. Internationalized addresses need SMTPUTF8 support end to end. Header lines must be folded under 998 characters.
+The output file sorts mixed tabs at the end, and a second pass marks long lines after each file.
 
 ## Sample output
 
@@ -88,7 +88,7 @@ Plus addressing (user+tag) is supported by many providers but not all. A valid s
 xaxog [repair] address #1: plus addressing (user+tag) is supported by many providers bu
 xaxog [repair] address #2: a valid syntax says nothing about whether the mailbox exists
 xaxog [pass] address #3: the local part is case-sensitive by spec but almost never in
-xaxog [repair] address #4: display names with commas must be quoted
+The summary line writes short names in a stable order, and a second pass records old entries at the end.
 ```
 
 ## Tests
